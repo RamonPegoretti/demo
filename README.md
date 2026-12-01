@@ -14,6 +14,11 @@ Live: https://ramonpegoretti.github.io/demo/
 | Pizzeria da Renato, Magliaso | `pizzeria-da-renato/` | Dated TYPO3 site (© 2020), German first (redesign pitch) |
 | Grotto degli Amici, Villa Luganese | `grotto-degli-amici/` | Template site with leftover placeholder captions, no menu (redesign pitch) |
 | Albergo della Posta, Astano | `albergo-della-posta/` | Decent WordPress site, mixed IT/DE text, conflicting hours (restaurant-page pitch) |
+| Ristorante Belcantone, Novaggio | `ristorante-belcantone/` | Facebook only (domain used for email) |
+| Osteria Valle, Caslano | `osteria-valle/` | osteriavalle.ch only redirects to a Wix site on another domain (redesign pitch) |
+| Osteria Soldati, Bioggio | `osteria-soldati/` | None (Gmail address) |
+| Garage alla Magliasina, Magliaso | `garage-alla-magliasina/` | Free directory template page (digitalone.site) — **garage template** |
+| DEMA Autoriparazioni, Magliaso | `dema-autoriparazioni/` | None (Yahoo address) — **garage template** |
 
 ## Structure
 - `assets/` — shared engine (`core.js`), cinematic `style.css` and `motion.js`
@@ -42,3 +47,13 @@ Sources: listings on ticino.ch, luganoregion.com, myswitzerland.com, search.ch, 
 **Albergo della Posta** — real menu and prices from the autumn 2026 menu PDF on posta-astano.ch; since 1888, Swiss Historic Hotels, ICOMOS 2005, pool, tennis. *Estimated:* restaurant hours (the site contradicts itself).
 
 **Photos:** all slots show the designed placeholder ("Qui: …"). Take your own photos on the visit, or ask the owner for theirs, then set `photos.*.src` in config.js.
+
+**Ristorante Belcantone** — confirmed (luganoregion.com): renovated, indoor room + outdoor terrace, international/Italian/Ticinese, pizzeria, autumn game menu, bar for breakfast. *Estimated:* hours, all dishes and prices.
+
+**Osteria Valle** — real hours, dishes and prices from the restaurant's own site (chef Mirto Marchesi). Nothing estimated except photo captions.
+
+**Osteria Soldati** — confirmed (local.ch): hours, pizza and risotto, homemade dishes, large terrace. *Estimated:* all dishes and prices.
+
+**Garage alla Magliasina** — confirmed: new management (Fabio Merlo) since Sept 2019, services, hours, WhatsApp mobile. *Estimated:* service wording only; no prices shown.
+
+**DEMA Autoriparazioni** — confirmed: address, phone, hours. *Estimated:* the whole service list (the listing has none).

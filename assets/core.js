@@ -94,7 +94,7 @@
         <h3 class="menu-cat-title"><span class="menu-cat-n">${String(i + 1).padStart(2, "0")}</span><span class="menu-cat-name">${esc(cat.category)}</span></h3>
         <ul class="menu-items">${cat.items.slice(0, limit || undefined).map(it => `
           <li class="menu-item">
-            <div class="menu-line"><span class="menu-name">${esc(it.name)}</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">${chf(it.price)}</span></div>
+            <div class="menu-line"><span class="menu-name">${esc(it.name)}</span>${it.price == null ? "" : `<span class="menu-dots" aria-hidden="true"></span><span class="menu-price">${chf(it.price)}</span>`}</div>
             ${it.desc ? `<p class="menu-desc">${esc(it.desc)}</p>` : ""}
           </li>`).join("")}
         </ul>
@@ -128,9 +128,9 @@
   /* ---- structured data ---- */
   const days = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
   const ld = {
-    "@context": "https://schema.org", "@type": "Restaurant", name: S.name, telephone: C.phone, email: C.email,
+    "@context": "https://schema.org", "@type": S.schemaType || "Restaurant", name: S.name, telephone: C.phone, email: C.email,
     address: { "@type": "PostalAddress", streetAddress: C.street, addressLocality: C.city, addressCountry: "CH" },
-    servesCuisine: S.kind, menu: "menu.html",
+    ...(S.schemaType ? {} : { servesCuisine: S.kind, menu: "menu.html" }),
     openingHoursSpecification: Object.entries(S.hours || {}).flatMap(([d, slots]) => slots.map(([o, c]) => ({ "@type": "OpeningHoursSpecification", dayOfWeek: days[d], opens: o, closes: c })))
   };
   const sc = document.createElement("script"); sc.type = "application/ld+json"; sc.textContent = JSON.stringify(ld); document.head.appendChild(sc);
