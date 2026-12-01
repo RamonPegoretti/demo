@@ -3,119 +3,123 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DEMA Autoriparazioni — Garage</title>
-<meta name="description" content="DEMA Autoriparazioni Sagl a Magliaso: meccanica, tagliandi, diagnosi, gomme e preparazione al collaudo per tutte le marche.">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#0A0D12">
+<title>DEMA Autoriparazioni — Autoriparazioni · Magliaso</title>
+<meta name="description" content="DEMA Autoriparazioni Sagl a Magliaso: meccanica, tagliandi, diagnosi, gomme e preparazione al collaudo per tutte le marche.">
+<meta name="theme-color" content="#EEF0F2">
 <script>document.documentElement.classList.add('js')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/style.css">
-<style>:root{--bg:#0A0D12;--bg-2:#111620;--ink:#E8ECF1;--ink-2:#8E98A6;--line:color-mix(in srgb,#E8ECF1 12%,transparent);--accent:#FF7A1A;--glow2:#1F4F8A;--glow3:#10284A;--ph:#151B25;--display:"Oswald", "Arial Narrow", sans-serif}.hero-title{text-transform:uppercase;font-weight:600;letter-spacing:-.01em;font-size:clamp(44px,9vw,170px);line-height:.92;overflow-wrap:normal;word-break:normal;hyphens:manual}@media(max-width:899px){.hero-title{font-size:9.5vw}}.h2,.visit-title{font-weight:500;text-transform:uppercase}.eyebrow{display:inline-block;width:max-content;max-width:100%;justify-self:start;align-self:start;height:max-content;border:1px solid var(--accent);color:var(--accent);padding:6px 12px;border-radius:2px;letter-spacing:.16em}.hl-n{color:var(--accent)}</style>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/garage.css">
+<style>:root{--accent:#FF6B1A;--on-accent:#FFFFFF;--dark:#101722;--bg:#EEF0F2}</style>
 </head>
 <body>
 <a class="skip" href="#main">Vai al contenuto</a>
 
-<header class="top">
-  <a class="brand" href="#top" data-field="name">DEMA Autoriparazioni</a>
-  <nav class="nav-panel" aria-label="Principale">
-    <a href="#sera">Al lavoro</a><a href="#menu">Servizi</a><a href="#visita">Orari</a><a href="#dove">Dove siamo</a>
-  </nav>
-  <a class="top-cta" data-href="book">Appuntamento</a>
-  <button class="burger" data-nav-toggle aria-expanded="false" aria-label="Menu"><span></span><span></span></button>
+<header class="g-top">
+  <a class="g-brand" href="#top"><span class="g-mark" aria-hidden="true">D</span><span data-field="name">DEMA Autoriparazioni</span></a>
+  <nav class="g-nav" aria-label="Principale"><a href="#servizi">Servizi</a><a href="#orari">Orari</a><a href="#dove">Dove siamo</a></nav>
+  <a class="g-btn g-btn-sm" data-href="tel">Chiama</a>
 </header>
 
 <main id="main">
-  <section class="hero" id="top">
-    <div class="glow" aria-hidden="true"></div>
-    <h1 class="hero-title">
-      <span class="t-base" data-field="name">DEMA Autoriparazioni</span>
-      <span class="t-lit" aria-hidden="true" data-field="name">DEMA Autoriparazioni</span>
-    </h1>
-    <div class="hero-foot">
-      <p class="eyebrow">Autoriparazioni · Magliaso</p>
-      <p class="hero-line" data-field="tagline">La tua officina sulla cantonale di Magliaso.</p>
-      <p class="status" data-open-state="closed"><i></i><span data-open-status>—</span></p>
-    </div>
-    <span class="scroll-cue" aria-hidden="true">Scroll</span>
-  </section>
-
-  <section class="intro">
-    <p class="eyebrow">L'officina</p>
-    <p class="words" data-words data-field="intro">Sulla cantonale di Magliaso, DEMA Autoriparazioni si occupa della tua auto dalla manutenzione di tutti i giorni alle riparazioni più impegnative: diagnosi, tagliandi, freni, gomme e preparazione al collaudo, con un preventivo chiaro prima di iniziare.</p>
-  </section>
-
-  <section class="pin" id="sera">
-    <div class="pin-sticky">
-      <div class="pin-head">
-        <p class="eyebrow">Al lavoro</p>
-        <h2 class="h2">Riparazioni <em>fatte</em> bene</h2>
+  <aside class="g-season" aria-label="Avviso"><p><strong>Gomme invernali:</strong> è il momento del cambio. Chiamate per fissare un appuntamento.</p><a data-href="tel">Prenota il cambio →</a></aside>
+  <section class="g-hero" id="top">
+    <div class="g-hero-text">
+      <p class="g-tag">Autoriparazioni · Magliaso</p>
+      <h1 class="g-h1">La tua auto, <em>riparata bene.</em></h1>
+      <p class="g-lead" data-field="tagline">La tua officina sulla cantonale di Magliaso.</p>
+      <div class="g-actions">
+        <a class="g-btn" data-href="tel">Chiama <span data-field="contact.phone">+41 91 606 87 29</span></a>
+        <a class="g-btn g-btn-ghost" data-href="whatsapp">WhatsApp</a>
       </div>
-      <div class="track">
-        <figure class="card c1"><div class="frame" data-photo="hero"></div><figcaption><span>01</span> L'officina</figcaption></figure>
-        <figure class="card c2"><div class="frame" data-photo="dish"></div><figcaption><span>02</span> La diagnosi</figcaption></figure>
-        <figure class="card c3"><div class="frame" data-photo="place"></div><figcaption><span>03</span> Il cambio gomme</figcaption></figure>
-        <figure class="card c4"><div class="frame" data-photo="people"></div><figcaption><span>04</span> Il team</figcaption></figure>
+      <p class="g-rating"><span class="g-stars" aria-hidden="true">★</span><b>5,0</b> su local.ch · 2 recensioni</p>
+      <p class="g-status" data-open-state="closed"><i></i><span data-open-status>—</span></p>
+    </div>
+    <figure class="g-hero-photo"><div class="g-frame" data-photo="hero"></div></figure>
+  </section>
+
+  <section class="g-strip" aria-label="In breve">
+    <ul><li>Tutte le marche</li><li>Diagnosi elettronica</li><li>Preventivo prima del lavoro</li><li>Sulla cantonale di Magliaso</li></ul>
+  </section>
+
+  <section class="g-sec" id="servizi">
+    <div class="g-sec-head">
+      <p class="g-num">01</p>
+      <h2 class="g-h2">Servizi</h2>
+      <p class="g-sub">Manutenzione e riparazioni per tutte le marche, con preventivo chiaro prima di iniziare. Preventivo gratuito su richiesta.</p>
+    </div>
+    <div class="g-services" data-menu></div>
+  </section>
+
+
+  <section class="g-sec g-steps-sec">
+    <div class="g-sec-head">
+      <p class="g-num">02</p>
+      <h2 class="g-h2">Come funziona</h2>
+    </div>
+    <ol class="g-steps"><li><b>Chiamate l&#x27;officina</b><span>Ci dite cosa succede alla vostra auto e fissiamo un giorno.</span></li><li><b>Diagnosi e preventivo</b><span>Troviamo il problema e vi diciamo prima quanto costa.</span></li><li><b>Auto pronta</b><span>Vi chiamiamo appena il lavoro è finito.</span></li></ol>
+  </section>
+
+  <section class="g-sec g-dark">
+    <div class="g-sec-head">
+      <p class="g-num">03</p>
+      <h2 class="g-h2">Perché DEMA</h2>
+      <p class="g-sub" data-field="intro">Sulla cantonale di Magliaso, DEMA Autoriparazioni si occupa della tua auto dalla manutenzione di tutti i giorni alle riparazioni più impegnative: diagnosi, tagliandi, freni, gomme e preparazione al collaudo, con un preventivo chiaro prima di iniziare.</p>
+    </div>
+    <ol class="g-why" data-highlights></ol>
+    <div class="g-photos">
+      <figure><div class="g-frame" data-photo="dish"></div><figcaption>La diagnosi</figcaption></figure>
+      <figure><div class="g-frame" data-photo="place"></div><figcaption>Il cambio gomme</figcaption></figure>
+      <figure><div class="g-frame" data-photo="people"></div><figcaption>Il team</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="g-sec" id="orari">
+    <div class="g-sec-head">
+      <p class="g-num">04</p>
+      <h2 class="g-h2">Orari e contatti</h2>
+    </div>
+    <div class="g-contact">
+      <div class="g-card">
+        <h3 class="g-h3">Orari dell'officina</h3>
+        <ul class="hours" data-hours></ul>
+        <p class="g-note" data-field="hoursNote"></p>
       </div>
-    </div>
-  </section>
-
-  <section class="menu-sec" id="menu">
-    <div class="menu-head">
-      <p class="eyebrow">I servizi</p>
-      <h2 class="h2">I <em>servizi</em></h2>
-      <a class="ghost" href="menu.html">Tutti i servizi</a>
-    </div>
-    <div class="menu-grid" data-menu data-menu-limit="3" data-menu-cats="3"></div>
-  </section>
-
-  <section class="facts">
-    <ol class="hl-list" data-highlights></ol>
-  </section>
-
-  <section class="visit" id="visita">
-    <div class="visit-glow" aria-hidden="true"></div>
-    <p class="eyebrow">Chiama l'officina</p>
-    <h2 class="visit-title">Porta l'auto <em>da DEMA</em><br>questa settimana.</h2>
-    <div class="visit-grid">
-      <div>
-        <a class="big-phone" data-href="tel" data-field="contact.phone">+41 91 606 87 29</a>
-        <p class="addr"><span data-field="contact.street">Via Cantonale 51</span><br><span data-field="contact.city">6983 Magliaso</span></p>
-        <div class="actions">
-          <a class="btn" data-href="book">Fissa un appuntamento</a>
-          <a class="ghost" data-href="maps">Indicazioni</a>
+      <div class="g-card g-card-accent">
+        <h3 class="g-h3">Fissa un appuntamento</h3>
+        <a class="g-phone" data-href="tel" data-field="contact.phone">+41 91 606 87 29</a>
+        <p class="g-addr"><span data-field="contact.street">Via Cantonale 51</span>, <span data-field="contact.city">6983 Magliaso</span></p>
+        <div class="g-actions">
+          <a class="g-btn g-btn-dark" data-href="tel">Chiama ora</a>
+          <a class="g-btn g-btn-line" data-href="whatsapp">WhatsApp</a>
+          <a class="g-btn g-btn-line" data-href="mail">Email</a>
         </div>
       </div>
-      <div>
-        <ul class="hours" data-hours></ul>
-        <p class="note" data-field="hoursNote">Sabato e domenica chiuso. Chiamate per fissare un appuntamento.</p>
-      </div>
     </div>
   </section>
-  <section class="where" id="dove" aria-labelledby="dove-t">
-    <div class="where-text">
-      <p class="eyebrow">Dove siamo</p>
-      <h2 class="h2" id="dove-t">A <em>Magliaso</em></h2>
-      <p class="where-addr">Via Cantonale 51<br>6983 Magliaso</p>
-      <p class="where-note">Sulla cantonale di Magliaso, tra Agno e Ponte Tresa.</p>
-      <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=DEMA+Autoriparazioni%2C+Via+Cantonale+51%2C+6983+Magliaso" target="_blank" rel="noopener">Indicazioni stradali</a>
+
+  <section class="g-sec g-where" id="dove">
+    <div class="g-sec-head">
+      <p class="g-num">05</p>
+      <h2 class="g-h2">Dove siamo</h2>
+      <p class="g-sub">Sulla cantonale di Magliaso, tra Agno e Ponte Tresa.</p>
+      <a class="g-btn g-btn-line" href="https://www.google.com/maps/dir/?api=1&amp;destination=DEMA+Autoriparazioni%2C+Via+Cantonale+51%2C+6983+Magliaso" target="_blank" rel="noopener">Indicazioni stradali</a>
     </div>
-    <div class="where-map"><iframe title="Mappa: DEMA Autoriparazioni" src="https://www.google.com/maps?q=DEMA+Autoriparazioni%2C+Via+Cantonale+51%2C+6983+Magliaso&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+    <div class="g-map"><iframe title="Mappa: DEMA Autoriparazioni" src="https://www.google.com/maps?q=DEMA+Autoriparazioni%2C+Via+Cantonale+51%2C+6983+Magliaso&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
   </section>
 </main>
 
-<footer class="foot">
-  <span>© <span data-year></span> <span data-field="name">DEMA Autoriparazioni</span></span>
-  <span><a data-href="instagram">Instagram</a> <a data-href="facebook">Facebook</a> <a data-href="mail">Email</a></span>
+<footer class="g-foot">
+  <span>© <span data-year></span> DEMA Autoriparazioni · Via Cantonale 51, 6983 Magliaso</span>
   <span class="demo-note">Demo non ufficiale · <a href="../">Ramon Pegoretti</a></span>
 </footer>
 
-<nav class="bar" aria-label="Azioni rapide">
-  <a data-href="tel">Chiama</a><a data-href="maps">Mappa</a><a data-href="book" class="bar-main">Appuntamento</a>
+<nav class="g-bar" aria-label="Azioni rapide">
+  <a data-href="tel" class="g-bar-main">Chiama</a><a data-href="whatsapp">WhatsApp</a><a data-href="maps">Mappa</a>
 </nav>
 
 <script src="config.js"></script>
 <script src="../assets/core.js"></script>
-<script src="../assets/motion.js"></script>
 </body>
 </html>
