@@ -3,7 +3,7 @@ window.SITE = {
   "name": "Garage alla Magliasina",
   "kind": "Garage",
   "schemaType": "AutoRepair",
-  "tagline": "Meccanica, carrozzeria e collaudi, sulla cantonale di Magliaso.",
+  "tagline": "L'officina sulla cantonale di Magliaso, con nuova gestione dal 2019.",
   "intro": "Sulla cantonale di Magliaso, il Garage alla Magliasina è aperto con la nuova gestione di Fabio Merlo da settembre 2019. Orgoglio per il nostro lavoro e qualità nei servizi: dalla riparazione del motore alla carrozzeria, dalle gomme al collaudo.",
   "story": [],
   "since": "2019",
